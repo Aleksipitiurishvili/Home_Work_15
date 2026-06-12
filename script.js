@@ -28,4 +28,4 @@ if (promoCode === "REEDU") {
     price = price * (1 - percent / 100 );
     console.log("you get 25% sale ");
 }
-console.log(`Your ticket price is ${price} GEl`)
+console.log(`Your ticket price is ${price} GEl`);
